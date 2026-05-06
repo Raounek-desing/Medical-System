@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <?php 
-// هذا السطر هو الأهم، بدونه لن يعمل أي كود PHP متعلق بقاعدة البيانات
+
 include 'includes/db.php'; 
 ?>
 <html lang="en" >
